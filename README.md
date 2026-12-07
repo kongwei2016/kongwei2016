@@ -1,6 +1,6 @@
 ### 👋 你好，我是 WeiKong
 
-前端开发 10 年，主力 React + TypeScript，目前在做 AIOps 平台的 Web 前端。最近在做 AI Agent 应用：RAG、工具调用、MCP、桌面端 Agent。
+前端开发 11 年，主力 React + TypeScript，目前在做 AIOps 平台的 Web 前端。最近在做 AI Agent 应用：RAG、工具调用、MCP、桌面端 Agent。
 
 **常用**：React · TypeScript · Next.js · Electron · Node.js ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
 
@@ -17,7 +17,7 @@
 
 ### 👋 Hi, I'm WeiKong
 
-Frontend engineer with 10 years of experience, mainly React + TypeScript, currently working on the web frontend of an AIOps platform. Lately I've been building AI agent apps: RAG, tool calling, MCP, and desktop agents.
+Frontend engineer with 11 years of experience, mainly React + TypeScript, currently working on the web frontend of an AIOps platform. Lately I've been building AI agent apps: RAG, tool calling, MCP, and desktop agents.
 
 **Stack**: React · TypeScript · Next.js · Electron · Node.js ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
 
