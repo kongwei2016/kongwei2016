@@ -12,3 +12,20 @@
 - **nextjs-lab**：Next.js 16 博客，每篇文章讲这个网站自己怎么实现。`Next.js` `React 19`
 
 另有练习项目：Spring Boot + MySQL / Redis / RabbitMQ，pytest + Playwright 自动化测试。
+
+---
+
+### 👋 Hi, I'm WeiKong
+
+Frontend engineer with 10 years of experience, mainly React + TypeScript, currently working on the web frontend of an AIOps platform. Lately I've been building AI agent apps: RAG, tool calling, MCP, and desktop agents.
+
+**Stack**: React · TypeScript · Next.js · Electron · Node.js ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
+
+#### Projects
+
+- **agent-lab**: An operations assistant for e-commerce merchants. Answers platform-rule questions with clause citations, queries store data in plain language and charts the results, and asks for confirmation before changing prices or delisting products. Comes with an eval set and prompt-injection defenses. `FastAPI` `LangGraph` `React` `MCP`
+- **Deskmate**: A desktop agent that runs your Mac through chat: find files, run commands, manage Git, query MySQL. Every write needs your confirmation and can be undone, and it can switch to a local model to work offline. The agent loop is hand-written, no framework. `Electron` `React` `TypeScript`
+- **electron-lab**: A video editor for Windows and macOS with multi-clip editing, lossless export, and auto-update. `Electron` `FFmpeg`
+- **nextjs-lab**: A Next.js 16 blog where every post explains how the site itself is built. `Next.js` `React 19`
+
+Also practice projects: Spring Boot with MySQL / Redis / RabbitMQ, and test automation with pytest + Playwright.
