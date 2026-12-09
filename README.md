@@ -25,7 +25,7 @@ Python-FastAPI + LangGraph 实现 RAG 问答、Text-to-SQL 操作，配有评测
 
 Frontend engineer with 11 years of experience, mainly React + TypeScript, currently working on the web frontend of an AIOps platform. Lately I've been building AI agent apps: RAG, tool calling, MCP, and desktop agents.
 
-**Stack**: React · TypeScript · Next.js · Electron · Node.js ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
+**Stack**: React · TypeScript · Electron · Node.js ｜ Java · Spring Boot ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
 
 #### Projects
 
