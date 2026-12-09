@@ -8,7 +8,7 @@ Python-FastAPI + LangGraph 实现 RAG 问答、Text-to-SQL 操作，配有评测
 
 基于Electron 自研 Agent AI桌面端助手(本机文件、终端、Git、SQL)。
 
-**常用**：React · TypeScript · Electron · Node.js ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
+**常用**：React · TypeScript · Electron · Node.js ｜ Java · Spring Boot ｜ Python · FastAPI · LangGraph ｜ Docker · Playwright
 
 #### 项目
 
